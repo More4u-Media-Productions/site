@@ -1,6 +1,6 @@
-# More4u Productions
+# More4u Studios
 
-More4u Productions is a Canadian youth-driven innovation studio building apps, products, entertainment and digital experiences around a simple idea: **More for You.**
+More4u Studios is a Canadian youth-driven innovation studio building apps, products, entertainment and digital experiences around a simple idea: **More for You.**
 
 The website presents the company, its products and its latest updates.
 
